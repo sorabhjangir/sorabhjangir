@@ -1,7 +1,7 @@
 #  Hi, I'm Sorabh Jangir  
  Crafting Web Solutions | MERN & Java | Salesforce CRM Enthusiast | Always Growing
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00C9A7&width=435&lines=I+build+scalable+web+apps;I+love+MERN+Stack+%26+Java;Always+learning+new+tech)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00C9A7&width=435&lines=I+build+scalable+web+apps;MERN+Stack+Learner+%26+Java;Always+learning+new+tech)](https://git.io/typing-svg)
 
 ---
 
