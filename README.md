@@ -28,7 +28,8 @@ UI isn’t decoration for me,it’s discipline.
 **UI & Design Systems**
 - shadcn/ui  
 - Ant Design
-- Tailwind css  
+- Tailwind css
+- Framer Motion
 
 **Practices**
 - Reusable component architecture  
