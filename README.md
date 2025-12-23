@@ -1,6 +1,6 @@
 # Hi, I’m Sorabh 
 
-**Software Engineer | Associate Software Engineer @ Techsbiz.com**
+**Software Engineer | Frontend-Focused**
 
 I’m a frontend-focused Software Engineer who builds clean, scalable, and user-centric web applications.  
 Strong believer in fundamentals, obsessed with UI precision, and committed to writing code that ages well.
