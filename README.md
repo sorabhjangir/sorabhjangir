@@ -63,9 +63,6 @@ No shortcuts. No clutter. Just solid engineering.
 - UI-focused applications with clean layouts  
 - Experiments around frontend architecture and design systems  
 
-Pinned repositories = [my best work](https://github.com/sorabhjangir/EngageHub-).  
-Everything else = learning in public.
-
 ---
 
 ##  Let’s Connect
